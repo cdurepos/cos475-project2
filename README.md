@@ -19,5 +19,7 @@ Accurately predicting physical behaviors from smartphone sensor data lays the gr
 
 1. Data Analysis & Exploration
 2. Interaction & Resampling Experiments
+   - Mat Poulin
 3. Dimensionality Reduction Experiments
+   - Mat Poulin
 4. Discussion & Future Works
