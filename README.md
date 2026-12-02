@@ -9,7 +9,7 @@ This repository was created for and designed to host Project 2 in the COS475 Adv
 
 ## Introduction
 
-This project uses the [Human Activity Recognition with Smartphones dataset from Kaggle]{https://www.kaggle.com/datasets/uciml/human-activity-recognition-with-smartphones} to classify six everyday human body states, those being walking, walking upstairs, walking downstairs, sitting, standing, and laying. The dataset contains 561 engineered time and frequency-domain features collected from smartphone sensors across 30 volunteers.
+This project uses the [Human Activity Recognition with Smartphones dataset from Kaggle](https://www.kaggle.com/datasets/uciml/human-activity-recognition-with-smartphones) to classify six everyday human body states, those being walking, walking upstairs, walking downstairs, sitting, standing, and laying. The dataset contains 561 engineered time and frequency-domain features collected from smartphone sensors across 30 volunteers.
 
 The project aims to explore how the interaction and resampling of data from smartphone sensors can be used to improve body state prediction, and how dimensionality reduction techniques such as PCA and UMAP may be used to compress the high-dimensional feature space and how said compression affects those predictions.
 
