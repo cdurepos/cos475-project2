@@ -18,8 +18,10 @@ Accurately predicting physical behaviors from smartphone sensor data lays the gr
 ## Project Task Distribution
 
 1. Data Analysis & Exploration
+   - Clayton Durepos
 2. Interaction & Resampling Experiments
-   - Mat Poulin
+   - Clayton Durepos
 3. Dimensionality Reduction Experiments
    - Mat Poulin
 4. Discussion & Future Works
+   - Mat Pouli
