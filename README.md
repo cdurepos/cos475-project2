@@ -24,4 +24,4 @@ Accurately predicting physical behaviors from smartphone sensor data lays the gr
 3. Dimensionality Reduction Experiments
    - Mat Poulin
 4. Discussion & Future Works
-   - Mat Pouli
+   - Mat Poulin
