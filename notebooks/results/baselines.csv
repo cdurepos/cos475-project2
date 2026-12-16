@@ -1,0 +1,5 @@
+model,n_features,cv_macroF1_mean,cv_macroF1_sd,fit_s,predict_ms_per_1k,test_acc,test_macroF1
+LogReg,561,0.9353,0.0341,2.4041,5.0397,0.9552,0.955
+LinearSVC,561,0.939,0.0421,3.906,4.7876,0.962,0.9629
+RBF SVC,561,0.9295,0.0251,2.139,662.5878,0.9542,0.9533
+RandForest,561,0.9012,0.054,5.8528,43.2059,0.9267,0.9249
